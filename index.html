@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bling Park: học lại ngữ pháp tiếng Anh</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Học lại toàn bộ ngữ pháp tiếng Anh từ nền tảng trong một công viên giải trí về đêm.">
+<meta name="theme-color" content="#0c0826">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23221a52'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ffd451'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts/fonts.css?v=1">
+<link rel="stylesheet" href="styles/theme.css?v=1">
+<link rel="stylesheet" href="styles/base.css?v=1">
+<link rel="stylesheet" href="styles/art.css?v=1">
+<link rel="stylesheet" href="styles/home.css?v=1">
+<link rel="stylesheet" href="styles/play.css?v=1">
+</head>
+<body>
+<svg class="glows" width="0" height="0" aria-hidden="true"><defs>
+<radialGradient id="glow0"><stop stop-color="#ffd451" stop-opacity=".9"/><stop offset=".35" stop-color="#ffd451" stop-opacity=".35"/><stop offset="1" stop-color="#ffd451" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow1"><stop stop-color="#ff7ab8" stop-opacity=".9"/><stop offset=".35" stop-color="#ff7ab8" stop-opacity=".35"/><stop offset="1" stop-color="#ff7ab8" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2"><stop stop-color="#5fe3ff" stop-opacity=".9"/><stop offset=".35" stop-color="#5fe3ff" stop-opacity=".35"/><stop offset="1" stop-color="#5fe3ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow3"><stop stop-color="#7dffb8" stop-opacity=".9"/><stop offset=".35" stop-color="#7dffb8" stop-opacity=".35"/><stop offset="1" stop-color="#7dffb8" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow4"><stop stop-color="#c19bff" stop-opacity=".9"/><stop offset=".35" stop-color="#c19bff" stop-opacity=".35"/><stop offset="1" stop-color="#c19bff" stop-opacity="0"/></radialGradient>
+</defs></svg>
+<div id="home" hidden>
+  <header class="hero">
+    <div id="hero-scene"></div>
+    <div class="wrap hero-text">
+      <h1>Bling Park</h1>
+      <p class="lead">Học lại toàn bộ ngữ pháp tiếng Anh từ nền tảng. Mỗi bài học xong, một chiếc đèn sáng lên.</p>
+      <a class="button go" id="continue" href="#home"></a>
+      <p id="lit-count"></p>
+    </div>
+  </header>
+  <nav class="tab-bar" aria-label="Các phần của khóa học"><div class="wrap" id="level-tabs" role="tablist" aria-label="Các phần"></div></nav>
+  <main id="panel"></main>
+  <footer class="wrap play-bar"><button class="button quiet sound"></button></footer>
+</div>
+<div id="play" hidden>
+  <nav class="wrap play-bar"><a class="button" href="#home">Về công viên</a><button class="button quiet sound"></button></nav>
+  <main id="stage"></main>
+</div>
+
+<!-- Core -->
+<script src="src/core/random.js?v=1"></script>
+<script src="src/core/dom.js?v=1"></script>
+<script src="src/core/registry.js?v=1"></script>
+<script src="src/core/progress.js?v=1"></script>
+<script src="src/core/audio.js?v=1"></script>
+<script src="src/core/speech.js?v=1"></script>
+
+<!-- Drawings -->
+<script src="src/art/lights.js?v=1"></script>
+<script src="src/art/rides.js?v=1"></script>
+<script src="src/art/scenes.js?v=1"></script>
+
+<!-- Questions and lesson text -->
+<script src="src/kit/markup.js?v=1"></script>
+<script src="src/kit/questions.js?v=1"></script>
+
+<!-- Lessons, in the order of the course -->
+<script src="src/lessons/levels.js?v=1"></script>
+<script src="src/lessons/a-foundations/1-sentence.js?v=1"></script>
+<script src="src/lessons/a-foundations/2-be-and-have.js?v=1"></script>
+<script src="src/lessons/a-foundations/3-nouns.js?v=1"></script>
+<script src="src/lessons/a-foundations/4-articles.js?v=1"></script>
+<script src="src/lessons/a-foundations/5-quantifiers.js?v=1"></script>
+<script src="src/lessons/a-foundations/6-pronouns.js?v=1"></script>
+<script src="src/lessons/a-foundations/7-adjectives-adverbs.js?v=1"></script>
+<script src="src/lessons/b-tenses/1-present.js?v=1"></script>
+<script src="src/lessons/b-tenses/2-past.js?v=1"></script>
+<script src="src/lessons/b-tenses/3-present-perfect.js?v=1"></script>
+<script src="src/lessons/b-tenses/4-past-perfect.js?v=1"></script>
+<script src="src/lessons/b-tenses/5-future.js?v=1"></script>
+<script src="src/lessons/b-tenses/6-choosing-tenses.js?v=1"></script>
+<script src="src/lessons/b-tenses/7-questions.js?v=1"></script>
+<script src="src/lessons/c-structures/1-prepositions.js?v=1"></script>
+<script src="src/lessons/c-structures/2-comparison.js?v=1"></script>
+<script src="src/lessons/c-structures/3-modals.js?v=1"></script>
+<script src="src/lessons/c-structures/4-gerund-infinitive.js?v=1"></script>
+<script src="src/lessons/c-structures/5-conditionals.js?v=1"></script>
+<script src="src/lessons/c-structures/6-passive.js?v=1"></script>
+<script src="src/lessons/c-structures/7-phrasal-verbs.js?v=1"></script>
+<script src="src/lessons/d-advanced/1-relative-clauses.js?v=1"></script>
+<script src="src/lessons/d-advanced/2-reported-speech.js?v=1"></script>
+<script src="src/lessons/d-advanced/3-clauses.js?v=1"></script>
+<script src="src/lessons/d-advanced/4-linking.js?v=1"></script>
+<script src="src/lessons/d-advanced/5-past-modals.js?v=1"></script>
+<script src="src/lessons/d-advanced/6-unreal.js?v=1"></script>
+<script src="src/lessons/d-advanced/7-emphasis.js?v=1"></script>
+
+<!-- Screens -->
+<script src="src/app/round-view.js?v=1"></script>
+<script src="src/app/lesson-view.js?v=1"></script>
+<script src="src/app/home.js?v=1"></script>
+<script src="src/app/main.js?v=1"></script>
+</body>
+</html>

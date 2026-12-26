@@ -1,0 +1,36 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--night-0); color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; font: 500 18px/1.5 var(--font); color: var(--text); background: linear-gradient(var(--night-0), var(--night-1) 700px); }
+h1, h2, p, ul, ol { margin: 0; }
+h1, h2 { line-height: 1.15; text-wrap: balance; }
+h1:focus { outline: none; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; }
+button, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+small { font-size: 15px; color: var(--text-soft); }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 24px; border: 2px solid var(--line); border-radius: 24px; background: var(--night-2); font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; }
+.button:hover { border-color: var(--light); }
+.button.go { background: var(--light); border-color: var(--light); color: var(--ink); box-shadow: 0 0 26px -4px var(--light); }
+.button.go:hover { filter: brightness(1.1); }
+.button.quiet { background: none; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.actions.end { justify-content: flex-end; min-height: 48px; }
+.actions.between { justify-content: space-between; }
+
+.speak { flex: none; display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: var(--night-3); color: var(--light); }
+.speak:hover { background: var(--light); color: var(--ink); }
+.speak svg { width: 22px; fill: currentColor; }
+.speak .wave { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.speak.wide { display: inline-flex; align-items: center; gap: 6px; width: auto; padding: 0 16px; border-radius: 20px; font-weight: 700; }
+
+.meter { height: 12px; border-radius: 6px; background: var(--night-3); }
+.meter i { display: block; min-width: 12px; height: 100%; border-radius: 6px; background: var(--light); box-shadow: 0 0 14px var(--light); }
+.stars { display: inline-flex; gap: 2px; }
+.stars svg { width: 20px; fill: none; stroke: #8576cf; stroke-width: 1.8; stroke-linejoin: round; }
+.stars .on { fill: var(--gold); stroke: var(--gold); }
+.lead { font-size: 20px; color: var(--text-soft); text-wrap: pretty; }

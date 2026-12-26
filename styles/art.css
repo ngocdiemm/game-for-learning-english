@@ -1,0 +1,87 @@
+/* Drawings: bulbs, rides, Bling. */
+.scene { display: block; width: 100%; height: 100%; }
+.wire { fill: none; stroke: #6d5cc0; stroke-width: 2; }
+.bulb { stroke: none; }
+.halo { opacity: .75; }
+.c0 .halo { fill: url(#glow0); } .c1 .halo { fill: url(#glow1); } .c2 .halo { fill: url(#glow2); } .c3 .halo { fill: url(#glow3); } .c4 .halo { fill: url(#glow4); }
+.star { fill: #fff; }
+.moon { fill: #fff3c4; }
+.moon-halo { fill: url(#glow0); opacity: .4; }
+.hill { fill: #1f1650; }
+.ground { fill: #120b33; }
+.puddle { fill: url(#glow0); opacity: .6; }
+.firework { fill: currentColor; stroke-width: 3; stroke-linecap: round; }
+.firework.c0 { fill: var(--gold); } .firework path { fill: none; }
+
+.frame { fill: none; stroke: #8b7bdc; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+.frame.thin { stroke-width: 3.500; stroke: #6555b3; }
+.spokes { fill: none; stroke: #a798ee; stroke-width: 3; }
+.hub { fill: #fff3c4; }
+.cabin { fill: #f4eeff; }
+.trim { fill: none; stroke-width: 4; }
+.cream { fill: #fff5e8; }
+.mast { fill: #ffd98a; }
+.pole { stroke: #ffe7a8; stroke-width: 4; }
+.deck { fill: #6c4fd0; }
+.floor-glow { fill: var(--gold); opacity: .2; }
+.pony { fill: #fff; }
+.mane, .pony, .carousel path { stroke: none; }
+.ink { fill: var(--ink); }
+.track { fill: none; stroke: #ff9fcd; stroke-width: 6; stroke-linecap: round; }
+.track.under { stroke: #7c4fc9; transform: translateY(9px); stroke-width: 4; }
+.face { fill: #ffe0c4; }
+.smile { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; }
+.smile.light { stroke: #fff; }
+.wall { fill: #8d74e8; }
+.wall.front { fill: #a18af2; }
+.window { fill: #ffe58a; }
+.gate { fill: #35206f; }
+.tent-door { fill: #35206f; }
+.shine { fill: #fff; opacity: .9; }
+
+.belly-halo { fill: url(#glow0); opacity: .8; }
+.belly { fill: #ffdc5e; }
+.belly-line { fill: none; stroke: #e9a92b; stroke-width: 3; }
+.head { fill: #4b3aa8; }
+.eyes { fill: #fff; }
+.cheek { fill: var(--pink); }
+.wings { fill: #a9f1ff; opacity: .8; }
+.feeler { fill: none; stroke: #6a57d1; stroke-width: 5; stroke-linecap: round; }
+
+.lantern { display: block; }
+.lantern-body { fill: #372b78; stroke: #6d5cc0; stroke-width: 2.500; }
+.lantern-rib { fill: none; stroke: #6d5cc0; stroke-width: 2; }
+.lantern-cap { fill: #6d5cc0; }
+.lantern-tail { fill: none; stroke: #6d5cc0; stroke-width: 3; stroke-linecap: round; }
+.lantern-plate { fill: var(--night-1); }
+.lantern text { fill: var(--text); font: 800 32px var(--font); }
+.lantern-glow { fill: url(#glow0); opacity: 0; }
+.tenses .lantern-glow { fill: url(#glow1); } .structures .lantern-glow { fill: url(#glow2); } .advanced .lantern-glow { fill: url(#glow4); }
+.lit .lantern-body { fill: var(--light); stroke: #fff3c4; }
+.lit .lantern-rib { stroke: #fff; opacity: .55; }
+.lit .lantern-cap { fill: #fff3c4; }
+.lit .lantern-tail { stroke: var(--light); }
+.lit .lantern-glow { opacity: .9; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .halo, .star { animation: blink 2.4s ease-in-out infinite; }
+  .t1 .halo, .star.t1 { animation-delay: -.6s; } .t2 .halo, .star.t2 { animation-delay: -1.2s; } .t3 .halo, .star.t3 { animation-delay: -1.8s; }
+  .wheel { animation: turn 60s linear infinite; }
+  .gondola { animation: turn 60s linear infinite reverse; }
+  .horse { animation: bob 2.6s ease-in-out infinite; } .h1 { animation-delay: -1.3s; }
+  .cart { offset-path: path('M-230 -30C-190 -30-180 -190-130 -190S-80 -40-34 -40S20 -150 66 -150S120 -30 170 -30H235'); animation: ride 9s linear infinite; }
+  .cart1 { animation-delay: .32s; } .cart2 { animation-delay: .64s; }
+  .firework { animation: burst 3.6s ease-out infinite; } .firework.t1 { animation-delay: -.9s; } .firework.t2 { animation-delay: -1.8s; } .firework.t3 { animation-delay: -2.7s; }
+  .bling { animation: bob 2.8s ease-in-out infinite; }
+  .now .lantern-glow { animation: call 1.8s ease-in-out infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cart0 { transform: translate(-130px, -190px); } .cart1 { transform: translate(-34px, -40px); } .cart2 { transform: translate(66px, -150px); }
+}
+@keyframes blink { 50% { opacity: .3; } }
+@keyframes turn { to { transform: rotate(360deg); } }
+@keyframes bob { 50% { transform: translateY(-7px); } }
+@keyframes ride { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+@keyframes burst { 0% { transform: scale(.1); opacity: 0; } 25% { opacity: 1; } 60% { transform: scale(1); opacity: 1; } 100% { transform: scale(1.08); opacity: 0; } }
+@keyframes call { 50% { opacity: .95; } }
+.glows { position: absolute; }

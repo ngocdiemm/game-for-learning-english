@@ -1,0 +1,33 @@
+/* Night sky, neon lights. */
+:root {
+  --night-0: #0c0826;
+  --night-1: #160f3a;
+  --night-2: #221a52;
+  --night-3: #30266d;
+  --line: #4a3d92;
+  --text: #fbf7ff;
+  --text-soft: #cfc4f2;
+  --ink: #1a1140;
+
+  --gold: #ffd451;
+  --pink: #ff7ab8;
+  --cyan: #5fe3ff;
+  --mint: #7dffb8;
+  --violet: #c19bff;
+  --red: #ff8d8d;
+
+  --light: var(--gold); /* the colour of the open level */
+  --font: 'Baloo 2', 'Segoe UI', system-ui, sans-serif;
+}
+.foundations { --light: var(--gold); }
+.tenses { --light: var(--pink); }
+.structures { --light: var(--cyan); }
+.advanced { --light: var(--violet); }
+.notes { --light: var(--mint); }
+
+/* colours of the lights, see art/lights.js */
+.c0 { fill: var(--gold); stroke: var(--gold); }
+.c1 { fill: var(--pink); stroke: var(--pink); }
+.c2 { fill: var(--cyan); stroke: var(--cyan); }
+.c3 { fill: var(--mint); stroke: var(--mint); }
+.c4 { fill: var(--violet); stroke: var(--violet); }
