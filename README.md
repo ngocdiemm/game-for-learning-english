@@ -1,11 +1,11 @@
 # Bling Park
 
-Game học lại toàn bộ ngữ pháp tiếng Anh từ nền tảng, trong một công viên giải trí về đêm. Mỗi bài học xong thắp sáng một chiếc đèn. 140 bài trong 28 chương, tất cả là trắc nghiệm.
+Game học lại toàn bộ ngữ pháp tiếng Anh từ nền tảng, trong một công viên giải trí về đêm. Mỗi bài học xong thắp sáng một chiếc đèn. 148 bài trong 35 chương, tất cả là trắc nghiệm.
 
 | Phần | Chương |
 | --- | --- |
 | A. Nền tảng | Từ loại và câu, Be và have, Danh từ, Mạo từ, Lượng từ, Đại từ, Tính từ và trạng từ |
-| B. Các thì | Hiện tại, Quá khứ, Hiện tại hoàn thành, Quá khứ hoàn thành, Tương lai, Chọn đúng thì, Câu hỏi |
+| B. Các thì | Hiện tại (đơn, tiếp diễn, hoàn thành, hoàn thành tiếp diễn), Quá khứ (đơn, tiếp diễn, hoàn thành, hoàn thành tiếp diễn), Tương lai (đơn, tiếp diễn, hoàn thành, hoàn thành tiếp diễn), Tổng ôn 12 thì, Câu hỏi |
 | C. Cấu trúc | Giới từ, So sánh, Động từ khuyết thiếu, V-ing và to V, Câu điều kiện, Câu bị động, Cụm động từ |
 | D. Nâng cao | Mệnh đề quan hệ, Câu tường thuật, Mệnh đề phụ, Nối câu, Suy đoán và tiếc nuối, Câu giả định, Nhấn mạnh và đảo ngữ |
 
@@ -40,7 +40,7 @@ Thứ tự bài học là thứ tự thẻ `<script>` trong `index.html`.
 
 ### Thêm hoặc sửa bài
 
-- Mỗi file trong `src/lessons` gọi `defineChapter(...)` với 5 bài. Cú pháp của thẻ được mô tả ở đầu `src/kit/markup.js`.
+- Mỗi file trong `src/lessons` gọi `defineChapter(...)` cho một chương, thường 5 bài. Phần B có mỗi thì một chương nên số bài thay đổi từ 2 đến 7. Cú pháp của thẻ được mô tả ở đầu `src/kit/markup.js`.
 - Thêm chương: tạo file rồi thêm một thẻ `<script>` vào đúng chỗ trong `index.html`.
 - Không đổi `id` của bài và chương đã có, vì sao được lưu theo `id`.
 - Mỗi lần cập nhật, tăng số `?v=` ở mọi link trong `index.html` để trình duyệt tải file mới.

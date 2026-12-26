@@ -1,7 +1,7 @@
-/* B.VI: Chọn đúng thì */
+/* B.XIII: Tổng ôn 12 thì */
 defineChapter('tenses', {
   id: 'choosing-tenses',
-  title: 'Chọn đúng thì',
+  title: 'Tổng ôn 12 thì',
   blurb: 'Ghép 12 thì vào một tấm bản đồ và chọn thì cho đúng.',
   lessons: [
     {

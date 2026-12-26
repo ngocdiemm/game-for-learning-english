@@ -1,4 +1,4 @@
-/* B.VII: Câu hỏi */
+/* B.XIV: Câu hỏi */
 defineChapter('tenses', {
   id: 'questions',
   title: 'Câu hỏi',

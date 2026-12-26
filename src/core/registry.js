@@ -3,7 +3,7 @@
    in index.html is the order of the course. */
 const LEVELS = [];
 const LESSONS = [];
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV'];
 
 /** @param {{id, letter, title, ride, blurb}} level */
 const defineLevel = (level) => LEVELS.push({ ...level, chapters: [] });
